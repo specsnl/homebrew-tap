@@ -3,15 +3,15 @@ cask "specs-agentic-mode@rc" do
   binary "specs-agentic-mode", target: "sam"
   generate_completions_from_executable "specs-agentic-mode", "completion", base_name: "sam", shells: [:fish]
 
-  version "0.1.0-rc.3"
+  version "0.1.0-rc.4"
 
   on_macos do
     on_arm do
-      sha256 "537a41b72e3c5343618bfb4473321e5020532735bea32a9724f8513cce80b21d"
+      sha256 "ec2219ba1d567fbef08a8e036495cebd0341e2e560586885564fee15ebcb4e37"
       url "https://github.com/specsnl/specs-agentic-mode/releases/download/v#{version}/specs-agentic-mode_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "34422442a675a2a496ecb071b53e157b6ceb8a67b6c786dfcc566299efb32f66"
+      sha256 "a1e924d8eb41adda6c8405edde85760bb4035dc3fac9afd6994e109f9c60ad66"
       url "https://github.com/specsnl/specs-agentic-mode/releases/download/v#{version}/specs-agentic-mode_darwin_amd64.tar.gz"
     end
   end
@@ -26,12 +26,6 @@ cask "specs-agentic-mode@rc" do
   depends_on :macos
 
   binary "specs-agentic-mode"
-
-  preflight_steps do
-    on_macos do
-      run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{staged_path}}/specs-agentic-mode"]
-    end
-  end
 
   generate_completions_from_executable "specs-agentic-mode", "completion"
 
