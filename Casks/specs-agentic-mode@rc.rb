@@ -3,15 +3,15 @@ cask "specs-agentic-mode@rc" do
   binary "specs-agentic-mode", target: "sam"
   generate_completions_from_executable "specs-agentic-mode", "completion", base_name: "sam", shells: [:fish]
 
-  version "0.2.0-rc.2"
+  version "0.2.0"
 
   on_macos do
     on_arm do
-      sha256 "cbfd9890ffa5217853af9003b1ef53f33727ad477bbe6af2f08bbf69c57215b2"
+      sha256 "9965aa8767325056bc9ee97b416345e3b425dada47ee26818f433736e3423239"
       url "https://github.com/specsnl/specs-agentic-mode/releases/download/v#{version}/specs-agentic-mode_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "65e372cb4d4e33319fe10e7b5b2e1abb6b2c84aa49e7edf6699146a7df62aa6e"
+      sha256 "a0e1f141df34965c0b3b31a0329f3845147139d2e8fefec844469b093d2cdf64"
       url "https://github.com/specsnl/specs-agentic-mode/releases/download/v#{version}/specs-agentic-mode_darwin_amd64.tar.gz"
     end
   end
